@@ -1,0 +1,29 @@
+{
+  "name": "Banane pesée",
+  "short_name": "Banane pesée",
+  "description": "Commandez votre banane pesée et votre tarte salée, et suivez la préparation.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffcf2e",
+  "theme_color": "#1f6b2c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

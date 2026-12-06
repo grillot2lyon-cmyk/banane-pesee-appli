@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Banane pesée</title>
+<meta name="theme-color" content="#1f6b2c">
+<meta name="description" content="Commandez votre banane pesée et votre tarte salée, et suivez la préparation.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Banane pesée">
+<style>
+html,body{margin:0;height:100%;background:#ffcf2e;font:16px/1.4 system-ui,sans-serif}
+iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
+#load{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;color:#1d2a12;font-weight:700}
+#load img{width:96px;height:96px;border-radius:22px}
+</style>
+</head>
+<body>
+<div id="load"><img src="icon-192.png" alt=""><span>Chargement…</span></div>
+<iframe id="app" title="Commande Banane pesée" allow="clipboard-write"></iframe>
+<script>
+// Adresse du site de commande (Google Apps Script). À changer seulement si le site change d'adresse.
+const SITE='https://script.google.com/macros/s/AKfycbxy6O1fm7P2wUTO2qjmBVkdxFkpRgF6E7QXX8KpcIVX5hqJrv8gqGr404yfkiZNJIs/exec';
+const f=document.getElementById('app');
+f.addEventListener('load',()=>document.getElementById('load').remove());
+f.src=SITE+location.search;
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script>
+</body>
+</html>
